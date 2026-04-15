@@ -54,7 +54,7 @@ pip install paramiko cryptography python-docx openpyxl
 ### 3. 运行
 
 ```bash
-python dm_checker.py
+python main.py
 ```
 
 ## 快速开始
